@@ -1,1 +1,1 @@
-How to generate the code from a Yaml file
+[How to generate the code from a Yaml file](https://github.com/thinhnt1983/Ryu-DMM/wiki/How-to-generate-the-code-from-a-Yaml-file)
